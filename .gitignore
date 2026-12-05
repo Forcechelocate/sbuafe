@@ -1,0 +1,17 @@
+.idea/
+.venv/
+
+__pycache__/
+*.pyc
+
+.claude/settings.local.json
+.claude/worktrees/
+.claude/scheduled_tasks.json
+CLAUDE.local.md
+
+/code_filed/
+/code_tmp/*
+!/code_tmp/xirr
+/input/
+/data/*
+!/data/trades_example.json
